@@ -27,7 +27,7 @@ export DATABASE_URL="postgresql://postgres:MOT_DE_PASSE@localhost:5432/techcrunc
 python src/scrape.py
 ```
 
-## Analyser des données
+## Analyse des données
 
 1. Avec PostgreSQL
 ```bash
